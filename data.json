@@ -1,1 +1,1 @@
-{"generated":"2026-12-04T11:06:52+00:00","rules":{"peMax":20.0,"volMult":2.0,"rsiMin":50.0},"universe":{"NASDAQ":3263,"NYSE":2062},"scanned":5308,"passedRsiVolume":165,"peLookupsOk":165,"noPe":165,"batchesFailed":0,"stocks":[]}
+{"generated":"2026-12-05T03:41:13+00:00","rules":{"peMax":20.0,"volMult":2.0,"rsiMin":50.0},"universe":{"NASDAQ":3264,"NYSE":2061},"scanned":5314,"passedRsiVolume":120,"peLookupsOk":120,"noPe":120,"batchesFailed":0,"stocks":[]}
